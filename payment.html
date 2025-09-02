@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduCert - Payment</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">EduCert</div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="#" id="logout-btn">Logout</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1>Complete Your Payment</h1>
+            
+            <div class="payment-option">
+                <h2 id="course-name">IGCSE Materials</h2>
+                <p>Price: <strong id="course-price">Ksh 999</strong></p>
+                
+                <div class="payment-details">
+                    <h3>Payment Instructions</h3>
+                    <p>We use M-Pesa for secure payments:</p>
+                    <ol>
+                        <li>Go to M-Pesa on your phone</li>
+                        <li>Select Lipa na M-Pesa</li>
+                        <li>Select Pay Bill</li>
+                        <li>Enter Business Number: <strong>222111</strong></li>
+                        <li>Enter Account Number: <strong>2468890</strong></li>
+                        <li>Enter the amount: <strong id="payment-amount">Ksh 999</strong></li>
+                        <li>Enter your M-Pesa PIN and confirm</li>
+                    </ol>
+                </div>
+                
+                <form id="payment-form">
+                    <div class="form-group">
+                        <label for="phone">Your M-Pesa Phone Number (254...)</label>
+                        <input type="tel" id="phone" placeholder="254712345678" required>
+                    </div>
+                    
+                    <button type="submit" class="btn-accent">Confirm Payment</button>
+                    <div id="error-message" class="error-message" style="display: none;"></div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Powered by <a href="https://www.cambridge.org" target="_blank">Cambridge</a></p>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script src="js/payment.js"></script>
+</body>
+</html>

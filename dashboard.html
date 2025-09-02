@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduCert - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">EduCert</div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="#" id="logout-btn">Logout</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="welcome-section">
+                <h1 id="welcome-message">Hi Marion, welcome to Week 1 IGCSE Training</h1>
+                <p>Access your learning materials and track your progress</p>
+            </div>
+
+            <h2>IGCSE Materials (English & Literature)</h2>
+            <div class="course-grid">
+                <div class="course-card">
+                    <div class="course-header">
+                        <h3>PDF & Exam Materials</h3>
+                    </div>
+                    <div class="course-content">
+                        <p>Complete study materials including PDFs and practice exams.</p>
+                    </div>
+                    <div class="course-footer">
+                        <p>Ksh 999</p>
+                        <button class="btn-accent payment-redirect" data-course="PDF & Exam Materials" data-price="999">Purchase</button>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-header">
+                        <h3>Learn with Tutor</h3>
+                    </div>
+                    <div class="course-content">
+                        <p>Personalized tutoring sessions to accelerate your learning.</p>
+                    </div>
+                    <div class="course-footer">
+                        <p>Ksh 1899</p>
+                        <button class="btn-accent payment-redirect" data-course="Learn with Tutor" data-price="1899">Purchase</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fast-track">
+                <h2>Upgrade to Fast-Track</h2>
+                <p>Complete your course in 9 hours of flexible study</p>
+                <p>Only Ksh 1899</p>
+                <button class="payment-redirect" data-course="Fast-Track Program" data-price="1899">Upgrade Now</button>
+            </div>
+
+            <h2>Other Courses</h2>
+            <div class="course-grid">
+                <div class="course-card locked">
+                    <div class="course-header">
+                        <h3>CBC Curriculum</h3>
+                    </div>
+                    <div class="course-content">
+                        <p>Competency Based Curriculum materials for all levels.</p>
+                    </div>
+                    <div class="course-footer">
+                        <button class="locked-btn">Not Enrolled</button>
+                    </div>
+                </div>
+
+                <div class="course-card locked">
+                    <div class="course-header">
+                        <h3>Business Management</h3>
+                    </div>
+                    <div class="course-content">
+                        <p>Essential business management skills and strategies.</p>
+                    </div>
+                    <div class="course-footer">
+                        <button class="locked-btn">Not Enrolled</button>
+                    </div>
+                </div>
+
+                <div class="course-card locked">
+                    <div class="course-header">
+                        <h3>ICT & Computer Science</h3>
+                    </div>
+                    <div class="course-content">
+                        <p>Modern computing skills and programming fundamentals.</p>
+                    </div>
+                    <div class="course-footer">
+                        <button class="locked-btn">Not Enrolled</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Powered by <a href="https://www.cambridge.org" target="_blank">Cambridge</a></p>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
